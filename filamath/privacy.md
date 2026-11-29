@@ -31,6 +31,7 @@ Filamath stores the following **only on your device**, in the app's private stor
 - **Photos / Camera:** only when you choose to add a photo of a print or a shop logo. The image is saved inside the app on your phone.
 - **Files, AirDrop and the Share sheet:** Filamath only reads a file you choose to open with it.
 - **Quotes and backups** are created on your phone and leave it **only if you share or save them** to a place you choose.
+- **App Store pages and ratings:** when you tap one of our other apps, Filamath opens its App Store page inside the app or in the App Store, with a campaign label that tells Apple which of our apps sent you (no personal data is added). Apple may occasionally show its standard rating prompt. These are handled by **Apple** under Apple's privacy policy.
 - **"More free apps":** to avoid promoting an app you already have, Filamath checks on your phone whether our other apps are installed. The result is not sent anywhere.
 
 Filamath does **not** request your location, contacts, microphone, health data or any account information.
@@ -43,6 +44,9 @@ Filamath does **not** request your location, contacts, microphone, health data o
 | Approximate location (derived from IP address), device and ad-interaction data | Google AdMob | Serving and measuring ads, fraud prevention | No | Only if you allow tracking |
 | IP address, a random installation ID, app and update version | Expo (EAS Update) | Delivering app updates | No | No |
 | IP address (standard web request) | Cloudflare, which hosts pharaohdigital.co | Downloading the list of our other apps | No | No |
+| Crash reports and usage statistics, **only if you turned on "Share with App Developers"** in iOS Settings | Apple (App Store Connect) | Finding and fixing crashes | No | No |
+
+Filamath has **no analytics SDK** and no crash-reporting SDK of its own.
 
 ## 5. Service providers
 
@@ -76,6 +80,8 @@ Showing **personalized** ads with your advertising identifier may count as "shar
 
 You also have the right to know about, access, correct and delete your personal information, and not to be discriminated against for exercising these rights. Email us at the address in section 1. We hold no account data, so we may only be able to act on data held by our service providers, and we will help you do that.
 
+**Global Privacy Control / Do Not Track:** Filamath has no website tracking. In the app, the controls above (Privacy choices and iOS Tracking) are how you opt out.
+
 ## 9. Your rights and choices
 
 Wherever you live, you can:
@@ -106,10 +112,14 @@ Data on your phone is protected by iOS app sandboxing and, when your phone is lo
 
 Filamath is a general-audience app and is not directed at children under 13 (or under 16 where local law requires a higher age). Filamath itself collects no personal information from anyone. Ad requests are limited by a maximum content rating and are not treated as child-directed; if you believe a child's data was collected through ads, contact us and we will help with deletion.
 
-## 14. Changes
+## 14. Data breaches
 
-We may update this policy. The "Effective date" above shows the latest version. Material changes will be highlighted in the app or re-prompted through the consent flow where required.
+We hold no personal data on our own servers. If we learn of a security incident at one of our providers that affects Filamath users, we will notify affected users and authorities where the law requires.
 
-## 15. Contact
+## 15. Changes
+
+See also the [Filamath Terms of Use](/filamath/terms). We may update this policy. The "Effective date" above shows the latest version. Material changes will be highlighted in the app or re-prompted through the consent flow where required.
+
+## 16. Contact
 
 **Mike Shaker, LLC**, admin@pharaohdigital.co

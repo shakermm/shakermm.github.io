@@ -26,3 +26,4 @@ Open a file from the Files app, AirDrop, or the Share sheet of your slicer or cl
 Email **admin@pharaohdigital.co**. Include your iPhone model and, if a file won't import, the slicer and printer you used.
 
 - [Privacy policy](/filamath/privacy)
+- [Terms of use](/filamath/terms)
