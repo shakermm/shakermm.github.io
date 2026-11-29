@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "apps": [
+    {
+      "id": "stripmote",
+      "name": "Stripmote",
+      "pitch": "Control your LED strip lights — light up your prints and desk.",
+      "iconUrl": "https://pharaohdigital.co/stripmote.png",
+      "appStoreId": "6838988870",
+      "scheme": "stripmote",
+      "accent": "#8B7CFF",
+      "weight": 3,
+      "active": true
+    },
+    {
+      "id": "onemote",
+      "name": "OneMote",
+      "pitch": "One remote for every smart TV in the house.",
+      "iconUrl": "https://pharaohdigital.co/onemote.png",
+      "appStoreId": "6787641419",
+      "scheme": "onemote",
+      "accent": "#3B82F6",
+      "weight": 1,
+      "active": true
+    },
+    {
+      "id": "filamath",
+      "name": "Filamath",
+      "pitch": "Drop in your sliced file, get your price. Free 3D print cost calculator.",
+      "iconUrl": "https://pharaohdigital.co/filamath.png",
+      "appStoreId": "",
+      "scheme": "filamath",
+      "accent": "#FF7A1A",
+      "weight": 2,
+      "active": true
+    }
+  ]
+}
