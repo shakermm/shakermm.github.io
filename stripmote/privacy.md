@@ -1,6 +1,6 @@
 # Stripmote Privacy Policy
 
-**Effective date:** 2026-11-25
+**Effective date:** 2026-12-03
 **Live URL:** https://shakermm.github.io/stripmote/privacy
 
 This policy explains what data the Stripmote iOS app ("Stripmote", "the app") collects, why, who it is shared with, how long it is kept, and the choices and rights you have.
@@ -44,6 +44,7 @@ Stripmote does **not** request your location, contacts, photos, health data or a
 | Purchase history for *Remove Ads*, a random anonymous app user ID, app version, device model and iOS version | RevenueCat | Delivering and restoring your purchase | No | No |
 | Crash reports (error details, app version, device model, iOS version) | Sentry | Finding and fixing crashes | No | No |
 | IP address, a random installation ID, app and update version | Expo (EAS Update) | Delivering app updates | No | No |
+| IP address and your device's region setting | Apple (App Store lookup) | Checking at most once a day whether a newer Stripmote version is in the App Store, so the app can tell you | No | No |
 
 Payments for *Remove Ads* are processed entirely by **Apple**. We never see your name, email or payment details.
 
@@ -55,7 +56,7 @@ We share data only with these providers, only for the purposes above, and each i
 - **RevenueCat, Inc.:** [revenuecat.com/privacy](https://www.revenuecat.com/privacy)
 - **Functional Software, Inc. (Sentry):** [sentry.io/privacy](https://sentry.io/privacy/). We configure Sentry not to store IP addresses and not to collect personal data.
 - **650 Industries, Inc. (Expo):** [expo.dev/privacy](https://expo.dev/privacy)
-- **Apple** (App Store, payments, TestFlight): [apple.com/legal/privacy](https://www.apple.com/legal/privacy/)
+- **Apple** (App Store, App Store version check, payments, TestFlight): [apple.com/legal/privacy](https://www.apple.com/legal/privacy/)
 
 We do **not** sell your personal information for money. See section 9 for how personalized advertising is treated under US state laws.
 
