@@ -1,6 +1,6 @@
 # Filamath Privacy Policy
 
-**Effective date:** 2026-11-29
+**Effective date:** 2026-12-03
 **Live URL:** https://filamath.pharaohdigital.co/privacy
 
 This policy explains what data the Filamath iOS app ("Filamath", "the app") collects, why, who it is shared with, how long it is kept, and the choices and rights you have.
@@ -14,7 +14,7 @@ Contact: **admin@pharaohdigital.co**
 
 - **No accounts, no sign-up, and no Filamath servers.** We do not receive or store your spools, printers, prints, prices, files or photos.
 - Files you import are **read on your phone** and never uploaded.
-- The only data that leaves your phone goes to the service providers listed in section 5, for **ads** and **app updates**, plus a request for the list of our other apps (section 4).
+- The only data that leaves your phone goes to the service providers listed in section 5, for **ads** and **app updates**, plus a request for the list of our other apps and a once-a-day check for a newer App Store version (section 4).
 - **Personalized ads only with your permission.** There are no in-app purchases.
 
 ## 3. Data that stays on your phone
@@ -44,9 +44,12 @@ Filamath does **not** request your location, contacts, microphone, health data o
 | Approximate location (derived from IP address), device and ad-interaction data | Google AdMob | Serving and measuring ads, fraud prevention | No | Only if you allow tracking |
 | IP address, a random installation ID, app and update version | Expo (EAS Update) | Delivering app updates | No | No |
 | IP address (standard web request) | Cloudflare, which hosts pharaohdigital.co | Downloading the list of our other apps | No | No |
+| IP address and your App Store country (standard web request) | Apple (iTunes lookup service) | Checking, at most once a day, whether a newer version of Filamath is on the App Store so the app can tell you | No | No |
 | Crash reports and usage statistics, **only if you turned on "Share with App Developers"** in iOS Settings | Apple (App Store Connect) | Finding and fixing crashes | No | No |
 
 Filamath has **no analytics SDK** and no crash-reporting SDK of its own.
+
+The App Store version check asks Apple's public lookup service for Filamath's current version. The request is identical for every user (Filamath's bundle ID and your App Store country) and carries no account, device identifier, advertising identifier or app data.
 
 ## 5. Service providers
 
@@ -55,7 +58,7 @@ We share data only with these providers, only for the purposes above, and each i
 - **Google AdMob** and Google's User Messaging Platform: [policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites) · [Google privacy policy](https://policies.google.com/privacy)
 - **650 Industries, Inc. (Expo):** [expo.dev/privacy](https://expo.dev/privacy)
 - **Cloudflare, Inc.:** [cloudflare.com/privacypolicy](https://www.cloudflare.com/privacypolicy/)
-- **Apple** (App Store, TestFlight, App Store product pages and ratings shown inside the app): [apple.com/legal/privacy](https://www.apple.com/legal/privacy/)
+- **Apple** (App Store, App Store version check, TestFlight, App Store product pages and ratings shown inside the app): [apple.com/legal/privacy](https://www.apple.com/legal/privacy/)
 
 We do **not** sell your personal information for money. See section 8 for how personalized advertising is treated under US state laws.
 
@@ -69,7 +72,7 @@ We do **not** sell your personal information for money. See section 8 for how pe
 ## 7. Legal bases (EEA, UK and Switzerland)
 
 - **Consent:** personalized advertising, and storing or accessing information on your device for ads. You can withdraw consent at any time in **Settings → Privacy choices**.
-- **Legitimate interests:** delivering app updates and security fixes, showing the list of our other apps, and non-personalized ads where permitted. You may object at any time (see section 9).
+- **Legitimate interests:** delivering app updates and security fixes, telling you when a new App Store version is available, showing the list of our other apps, and non-personalized ads where permitted. You may object at any time (see section 9).
 
 ## 8. US state privacy rights (including California)
 
